@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word & Character Counter Pro </title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+<link rel="stylesheet" href="../shared.css">
+<style>
+    #textInput { min-height: 240px; }
+    .read-time { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 1rem; }
+</style>
+</head>
+<body>
+<div class="page">
+    <div class="topnav">
+        <a class="brand" href="../index.html">🧰 ToolBox Hub</a>
+        <a class="back-link" href="../index.html">← All tools</a>
+    </div>
+
+    <header class="tool-header">
+        <h1>📝 Word &amp; Character Counter</h1>
+        <p>Paste or type your text to see live stats</p>
+    </header>
+
+    <div class="card">
+        <textarea id="textInput" placeholder="Start typing or paste your text here..."></textarea>
+        <div class="read-time" id="readTime">~0 min read</div>
+    </div>
+
+    <div class="results-grid">
+        <div class="result-card">
+            <span class="result-icon">🔤</span>
+            <span class="result-label">Words</span>
+            <span class="result-value" id="wordCount">0</span>
+        </div>
+        <div class="result-card">
+            <span class="result-icon">🔡</span>
+            <span class="result-label">Characters</span>
+            <span class="result-value" id="charCount">0</span>
+        </div>
+        <div class="result-card">
+            <span class="result-icon">🈁</span>
+            <span class="result-label">Characters (no spaces)</span>
+            <span class="result-value" id="charNoSpaceCount">0</span>
+        </div>
+        <div class="result-card">
+            <span class="result-icon">📄</span>
+            <span class="result-label">Sentences</span>
+            <span class="result-value" id="sentenceCount">0</span>
+        </div>
+        <div class="result-card">
+            <span class="result-icon">📑</span>
+            <span class="result-label">Paragraphs</span>
+            <span class="result-value" id="paraCount">0</span>
+        </div>
+        <div class="result-card">
+            <span class="result-icon">📏</span>
+            <span class="result-label">Avg word length</span>
+            <span class="result-value" id="avgWordLen">0</span>
+        </div>
+    </div>
+
+    <div class="btn-row" style="margin-top:1.5rem;">
+        <button class="btn btn-secondary" id="clearBtn" style="flex:1;">Clear</button>
+        <button class="btn btn-secondary" id="copyBtn" style="flex:1;">📋 Copy Text</button>
+    </div>
+
+    <footer class="site-footer">Everything is counted locally as you type — nothing leaves your browser.</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
